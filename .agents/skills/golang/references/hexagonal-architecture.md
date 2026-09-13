@@ -80,9 +80,9 @@ package port
 
 // Primary port — how the outside world drives the application
 type OrderService interface {
-    PlaceOrder(ctx context.Context, items []domain.Item) (string, error)
-    ShipOrder(ctx context.Context, orderID string) error
-    GetOrder(ctx context.Context, orderID string) (*domain.Order, error)
+    Place(ctx context.Context, items []domain.Item) (string, error)
+    Ship(ctx context.Context, orderID string) error
+    Get(ctx context.Context, orderID string) (*domain.Order, error)
 }
 ```
 
@@ -145,7 +145,7 @@ func NewOrderHandler(svc port.OrderService) *OrderHandler {
     return &OrderHandler{svc: svc}
 }
 
-func (h *OrderHandler) HandlePlaceOrder(w http.ResponseWriter, r *http.Request) {
+func (h *OrderHandler) PlaceOrder(w http.ResponseWriter, r *http.Request) {
     var req PlaceOrderRequest
     if err := json.NewDecoder(r.Body).Decode(&req); err != nil {
         http.Error(w, "invalid request", http.StatusBadRequest)
