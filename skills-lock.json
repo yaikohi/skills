@@ -42,18 +42,6 @@
       "source": "mattpocock/skills",
       "sourceType": "github"
     },
-    "golang": {
-      "computedHash": "71da3dbb80c58033ee211011126c009eb0737f5d64c7030529e07c863400e188",
-      "skillPath": "skills/golang-expert/golang/SKILL.md",
-      "source": "FilippoDeSilva/skills",
-      "sourceType": "github"
-    },
-    "golang-security": {
-      "computedHash": "7f9ed9a800de463170967b1e577d430bf1dbb0344bba03044c8c028a662ad253",
-      "skillPath": "skills/golang-expert/golang-security/SKILL.md",
-      "source": "FilippoDeSilva/skills",
-      "sourceType": "github"
-    },
     "grill-me": {
       "computedHash": "ab1acb9fbd9eaee03da254abb8a8de228d1e7a07475fe959da4a5eefa34ea4b9",
       "skillPath": "skills/productivity/grill-me/SKILL.md",
@@ -154,13 +142,6 @@
       "computedHash": "8a3136caaea8fa439521917a624496769eba40cf8c59f62b4113a0dc916288a3",
       "skillPath": "skills/in-progress/setup-ts-deep-modules/SKILL.md",
       "source": "mattpocock/skills",
-      "sourceType": "github"
-    },
-    "stop-slop": {
-      "commit": "8da1f030185bdfe8471220585162991eaeb970e9",
-      "computedHash": "02a5b429945020ed8a5ed4024d57384258c2596f09ab42c3e7498a8a43ec1c36",
-      "skillPath": "SKILL.md",
-      "source": "hardikpandya/stop-slop",
       "sourceType": "github"
     },
     "tdd": {
